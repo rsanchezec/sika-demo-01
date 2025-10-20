@@ -1,0 +1,27 @@
+# Esenciales
+setuptools
+python-dotenv==1.1.0
+
+# Azure AI
+azure-ai-projects==1.0.0b10
+azure-identity==1.21.0
+azure-search-documents==11.4.0
+azure-ai-inference
+# Streamlit UI
+streamlit==1.40.2
+
+# Dependencias para audio
+audio-recorder-streamlit>=0.0.8
+# SpeechRecognition para convertir audio a texto
+SpeechRecognition==3.10.0
+# PyAudio para procesamiento de audio (opcional, dependiendo del sistema)
+# Nota: PyAudio puede requerir instalación de dependencias del sistema
+# En Windows: puede requerir instalación manual
+# En Linux: sudo apt-get install python3-pyaudio portaudio19-dev
+# pyaudio==0.2.14
+
+# Dependencias opcionales para mejor rendimiento
+numpy>=1.24.0
+scipy>=1.11.0
+
+gtts

@@ -1,0 +1,11 @@
+# Dependencias del sistema para SpeechRecognition y procesamiento de audio
+# Este archivo es necesario para despliegues en Streamlit Cloud
+
+# PortAudio: librería para audio en tiempo real
+portaudio19-dev
+
+# FLAC: codec de audio sin pérdida para SpeechRecognition
+flac
+
+# FFmpeg: herramientas para procesamiento multimedia (opcional pero recomendado)
+ffmpeg

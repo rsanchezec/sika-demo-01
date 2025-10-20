@@ -1,0 +1,251 @@
+# ============================================
+# ARCHIVOS SENSIBLES Y CREDENCIALES
+# ============================================
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+*.env
+
+# Secretos de Streamlit
+.streamlit/secrets.toml
+
+# Credenciales Azure y configuraciones sensibles
+*.pem
+*.key
+*.cert
+*.crt
+credentials.json
+config.json
+secrets.json
+
+
+# ============================================
+# PYTHON
+# ============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+
+# ============================================
+# ARCHIVOS GRANDES (límite GitHub: 100MB)
+# ============================================
+# Modelos de Machine Learning
+*.h5
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+
+# Datasets grandes
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.feather
+data/
+datasets/
+raw_data/
+
+# Archivos de audio/video grandes
+*.mp3
+*.wav
+*.mp4
+*.avi
+*.mov
+*.flac
+
+# Imágenes grandes
+*.psd
+*.ai
+*.raw
+
+
+# ============================================
+# LOGS Y TEMPORALES
+# ============================================
+# Logs
+*.log
+logs/
+*.log.*
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+
+
+# ============================================
+# SISTEMA OPERATIVO
+# ============================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+
+# ============================================
+# IDEs Y EDITORES
+# ============================================
+# Visual Studio Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+
+# ============================================
+# STREAMLIT ESPECÍFICO
+# ============================================
+# Cache de Streamlit
+.streamlit/
+!.streamlit/config.toml
+
+
+# ============================================
+# AZURE ESPECÍFICO
+# ============================================
+# Azure Functions
+local.settings.json
+.azure/
+
+
+# ============================================
+# BASES DE DATOS
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+
+# ============================================
+# BACKUPS Y ARCHIVOS TEMPORALES
+# ============================================
+*.bak
+*.backup
+*.old
+*.orig
+
+
+# ============================================
+# NODE (si se usa algún frontend)
+# ============================================
+node_modules/
+package-lock.json
+yarn.lock
+
+
+# ============================================
+# OTROS
+# ============================================
+# Documentación compilada
+docs/_build/
+site/
+
+# Archivos comprimidos grandes
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Archivos de caché
+.cache/
+*.cache

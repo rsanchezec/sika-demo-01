@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker build -t sika-ai-assistant .)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
